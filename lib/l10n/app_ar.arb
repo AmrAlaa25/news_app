@@ -1,0 +1,21 @@
+
+{
+  "appName": "تطبيق الأخبار",
+  "home": "الرئيسية",
+  "goToHome": "الذهاب للرئيسية",
+  "theme": "النمط",
+  "language": "اللغة",
+  "dark": "ليلي",
+  "light": "نهاري",
+  "english":"الانجليزة",
+  "arabic": "العربية",
+  "goodMorning": "صباح الخير\nإليك بعض الأخبار لك",
+    "general": "عام",
+    "business": "أعمال",
+    "sports": "رياضة",
+    "technology": "تكنولوجيا",
+    "entertainment": "ترفيه",
+    "health": "صحة",
+    "science": "علوم",
+    "viewAll": "عرض الكل"
+  }
