@@ -5,8 +5,6 @@ import 'package:news_app/api/api_end_points.dart';
 import 'package:news_app/models/news/New_response.dart';
 import 'package:news_app/models/source/Source_response.dart';
 class ApiManager {
-  // https://newsapi.org/v2/top-headlines/sources?apiKey=e06b36bfe73f4d3eaacfaf0b7956cdfd
-  // https://newsapi.org/v2/everything?q=bitcoin&apiKey=e06b36bfe73f4d3eaacfaf0b7956cdfd
 
   static Future<SourceResponse> getSource({required String categoryId,String locale='en'}) async {
     try {
